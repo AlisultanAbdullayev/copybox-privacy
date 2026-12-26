@@ -25,7 +25,3 @@ Clips stay until you delete them. You can delete one clip, or all of them in Set
 ## Changing your mind
 
 You can turn off Full Access, Paste from Other Apps and iCloud for Copybox at any time in the Settings app.
-
-## Contact
-
-Questions? [Contact the developer on Telegram](https://t.me/unknownanonym).
